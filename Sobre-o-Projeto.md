@@ -27,3 +27,8 @@ _**Obtenha uma chave gratuita na [ExchangeRate-API](https://www.exchangerate-api
 _**Substitua sua chave API no arquivo script.js.**_
 
 _**Abra o arquivo index.html no seu navegador e comece a usar o conversor!**_
+
+# Imagens:
+![Captura de tela 2024-10-01 113456](https://github.com/user-attachments/assets/3bb65fb1-ec21-495c-a770-1148ce56eae8)
+![Captura de tela 2024-10-01 113515](https://github.com/user-attachments/assets/8d042e79-f114-4e78-a310-0a9d75a8ece4)
+![Captura de tela 2024-10-01 113604](https://github.com/user-attachments/assets/873fa3b8-29aa-4ec5-8b47-34102b8af964)
